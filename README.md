@@ -73,6 +73,9 @@ pharmacy/
   controllers/          auth, medicine, stock, supplier, sales, reports
 tests/                  unit, integration, functional, GUI and performance tests
 conftest.py             shared test fixtures
+pytest.ini              test settings
+docs/                   requirements, design, testing and review documents
+Practicals/             coursework submissions
 ```
 
 Requests go from a screen to a controller, which checks the user's role and the input, then reads or writes through `db.py`.
@@ -98,6 +101,44 @@ python3 -m pytest -s tests/test_performance.py   # show timings
 | **Total**   | **180** |
 
 At the last run all 180 passed, with 97% line coverage of the `pharmacy` package (Python 3.12). GUI tests are skipped when no display is available.
+
+## Documentation
+
+These documents describe the original build, so some figures and diagrams differ from the current code.
+
+**Requirements**
+
+- [Pharmacy_Inventory_Management_SRS.docx.pdf](docs/Pharmacy_Inventory_Management_SRS.docx.pdf)
+- [Pharmacy Inventory Management System UML Diagram.pdf](docs/Pharmacy%20Inventory%20Management%20System%20UML%20Diagram.pdf)
+
+**Design**
+
+- [Pharmacy_Inventory_Software_Design_Analysis_Report.pdf](docs/Pharmacy_Inventory_Software_Design_Analysis_Report.pdf)
+- [System Architecture Diagram.pdf](docs/System%20Architecture%20Diagram.pdf)
+- [UML-SEQUENCE AND ACTIVITY DIAGRAM.pdf](docs/UML-SEQUENCE%20AND%20ACTIVITY%20DIAGRAM.pdf)
+- [classdiag.drawio.pdf](docs/classdiag.drawio.pdf)
+- [dfdlevel0.drawio.pdf](docs/dfdlevel0.drawio.pdf)
+- [pharmacy_inventory_level1.drawio.pdf](docs/pharmacy_inventory_level1.drawio.pdf)
+
+**Planning and metrics**
+
+- [PIMS_Agile_Sprint_Board.pdf](docs/PIMS_Agile_Sprint_Board.pdf)
+- [Software Metrics  Complexity Analysis Pharmacy Inventory Management System.pdf](docs/Software%20Metrics%20%20Complexity%20Analysis%20Pharmacy%20Inventory%20Management%20System.pdf)
+
+**Testing and review**
+
+- [UnitIntegrationTestig202401100200181.docx](docs/UnitIntegrationTestig202401100200181.docx)
+- [Functional  Performance Testing202401100100181.docx](docs/Functional%20%20Performance%20Testing202401100100181.docx)
+- [PIMS_Final_Design_Review.pdf](docs/PIMS_Final_Design_Review.pdf)
+
+## Practicals
+
+Coursework submissions based on this project:
+
+- [Set1_Requirement_Engineering.pdf](Practicals/Set1_Requirement_Engineering.pdf)
+- [Set4_Software_Metrics_seed.pdf](Practicals/Set4_Software_Metrics_seed.pdf)
+- [Lakshya_pratap_singh_202401100200182_Software_Maintenance_Regression_Testing.pdf](Practicals/Lakshya_pratap_singh_202401100200182_Software_Maintenance_Regression_Testing.pdf)
+- [ESE_kushagra_202401100200180.docx](Practicals/ESE_kushagra_202401100200180.docx)
 
 ## Backup
 
